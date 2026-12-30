@@ -1,17 +1,24 @@
 version: 2
 models:
   - name: gold_ventes
-    description: Ventes nettoyées et enrichies, prêtes pour Power BI.
+    description: Lignes de facture réelles nettoyées et enrichies, prêtes pour Power BI.
     columns:
-      - name: id_vente
+      - name: ligne_id
         data_tests: [unique, not_null]
+      - name: facture
+        data_tests: [not_null]
       - name: client_id
         data_tests: [not_null]
-      - name: ville
+      - name: pays
         data_tests:
           - accepted_values:
-              values: ["Tanger", "Tétouan", "Martil", "Chefchaouen", "Larache"]
+              values: ["Australia", "Austria", "Belgium", "Channel Islands",
+                       "Cyprus", "Czech Republic", "Denmark", "EIRE", "Finland",
+                       "France", "Germany", "Hong Kong", "Italy", "Japan",
+                       "Malta", "Netherlands", "Norway", "Poland", "Portugal",
+                       "Spain", "Sweden", "Switzerland", "United Kingdom",
+                       "Unspecified"]
       - name: montant_total
         data_tests: [not_null]
-      - name: date_vente
+      - name: date_facture
         data_tests: [not_null]

@@ -1,11 +1,14 @@
--- Couche Gold : données exploitables pour le reporting.
+-- Couche Gold : lignes de facture exploitables pour le reporting.
 select
-    id_vente,
+    ligne_id,
+    facture,
     client_id,
-    produit,
-    ville,
+    code_produit,
+    description,
+    pays,
     quantite,
     prix_unitaire,
     round(quantite * prix_unitaire, 2) as montant_total,
-    date_vente
+    date_facture,
+    date_ingestion
 from {{ ref('stg_ventes') }}

@@ -1,17 +1,26 @@
--- Nettoyage de la couche Bronze : typage explicite et déduplication.
+-- Nettoyage de la couche Bronze (données réelles Online Retail II) :
+-- typage explicite, exclusion des annulations (factures « C... »),
+-- des quantités et prix non positifs, clients invités étiquetés,
+-- déduplication sur ligne_id.
 with source as (
     select * from read_csv_auto('../data/ventes_brutes.csv', header = true)
 ),
 typee as (
     select
-        cast(id_vente as integer) as id_vente,
-        trim(cast(client_id as varchar)) as client_id,
-        trim(cast(produit as varchar)) as produit,
-        trim(cast(ville as varchar)) as ville,
+        cast(ligne_id as integer) as ligne_id,
+        trim(cast(facture as varchar)) as facture,
+        trim(cast(code_produit as varchar)) as code_produit,
+        coalesce(nullif(trim(cast(description as varchar)), ''), 'NON RENSEIGNE') as description,
         cast(quantite as integer) as quantite,
+        cast(date_facture as timestamp) as date_facture,
         cast(prix_unitaire as double) as prix_unitaire,
-        cast(date_vente as timestamp) as date_vente
+        coalesce(cast(cast(client_id as integer) as varchar), 'INVITE') as client_id,
+        trim(cast(pays as varchar)) as pays,
+        cast(date_ingestion as timestamp) as date_ingestion
     from source
+    where facture not like 'C%'
+      and quantite > 0
+      and prix_unitaire > 0
 )
 select * from typee
-qualify row_number() over (partition by id_vente order by date_vente desc) = 1
+qualify row_number() over (partition by ligne_id order by date_facture desc) = 1

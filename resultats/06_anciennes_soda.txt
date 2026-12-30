@@ -1,21 +1,56 @@
-[10:02:23] Soda Core 3.5.6
-[10:02:23] Scan summary:
-[10:02:23] 7/8 checks PASSED: 
-[10:02:23]     gold_ventes in warehouse
-[10:02:23]       row_count > 0 [PASSED]
-[10:02:23]       Schema Check [PASSED]
-[10:02:23]       missing_count(client_id) = 0 [PASSED]
-[10:02:23]       missing_count(montant_total) = 0 [PASSED]
-[10:02:23]       invalid_count(montant_total) = 0 [PASSED]
-[10:02:23]       duplicate_count(id_vente) = 0 [PASSED]
-[10:02:23]       invalid_count(ville) = 0 [PASSED]
-[10:02:23] 1/8 checks FAILED: 
-[10:02:23]     gold_ventes in warehouse
-[10:02:23]       freshness(date_vente) < 1d [FAILED]
-[10:02:23]         max_column_timestamp: 2026-12-20 09:57:00
-[10:02:23]         max_column_timestamp_utc: 2026-12-20 09:57:00+00:00
-[10:02:23]         now_variable_name: NOW
-[10:02:23]         now_timestamp: 2026-12-30T10:02:23.120070+00:00
-[10:02:23]         now_timestamp_utc: 2026-12-30 10:02:23.120070+00:00
-[10:02:23]         freshness: 10 days, 0:05:23.120070
-[10:02:23] Oops! 1 failures. 0 warnings. 0 errors. 7 pass.
+Mode anciennes : 84711 lignes réelles écrites dans ventes_brutes.csv
+Période des factures : 2011-11-01 08:16:00 -> 2011-11-30 17:42:00
+Date d'ingestion du lot : 2026-12-20 11:11:00
+[PASS] expect_table_row_count_to_be_between (table)
+[PASS] expect_column_values_to_not_be_null (ligne_id)
+[PASS] expect_column_values_to_be_unique (ligne_id)
+[PASS] expect_column_values_to_not_be_null (facture)
+[PASS] expect_column_values_to_not_be_null (code_produit)
+[PASS] expect_column_values_to_be_between (quantite)
+[PASS] expect_column_values_to_be_between (prix_unitaire)
+[PASS] expect_column_values_to_be_in_set (pays)
+[PASS] expect_column_values_to_be_between (date_facture)
+[PASS] expect_column_values_to_not_be_null (client_id)
+[PASS] expect_column_values_to_not_be_null (description)
+
+Great Expectations : 11/11 attentes respectées
+Données Bronze ACCEPTÉES -> passage à dbt
+11:11:56  Running with dbt=1.8.9
+11:11:57  Registered adapter: duckdb=1.8.4
+11:11:57  Found 2 models, 7 data tests, 426 macros
+11:11:57  
+11:11:57  Concurrency: 1 threads (target='dev')
+11:11:57  
+11:11:57  1 of 2 START sql view model main.stg_ventes .................................... [RUN]
+11:11:57  1 of 2 OK created sql view model main.stg_ventes ............................... [OK in 0.29s]
+11:11:57  2 of 2 START sql table model main.gold_ventes .................................. [RUN]
+11:11:58  2 of 2 OK created sql table model main.gold_ventes ............................. [OK in 0.52s]
+11:11:58  
+11:11:58  Finished running 1 view model, 1 table model in 0 hours 0 minutes and 0.98 seconds (0.98s).
+11:11:58  
+11:11:58  Completed successfully
+11:11:58  
+11:11:58  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 TOTAL=2
+[11:11:59] Soda Core 3.5.6
+[11:11:59] Scan summary:
+[11:11:59] 8/9 checks PASSED: 
+[11:11:59]     gold_ventes in warehouse
+[11:11:59]       row_count > 50000 [PASSED]
+[11:11:59]       Schema Check [PASSED]
+[11:11:59]       missing_count(client_id) = 0 [PASSED]
+[11:11:59]       missing_count(montant_total) = 0 [PASSED]
+[11:11:59]       invalid_count(montant_total) = 0 [PASSED]
+[11:11:59]       duplicate_count(ligne_id) = 0 [PASSED]
+[11:11:59]       invalid_count(quantite) = 0 [PASSED]
+[11:11:59]       invalid_count(pays) = 0 [PASSED]
+[11:11:59] 1/9 checks FAILED: 
+[11:11:59]     gold_ventes in warehouse
+[11:11:59]       freshness(date_ingestion) < 1d [FAILED]
+[11:11:59]         max_column_timestamp: 2026-12-20 11:11:00
+[11:11:59]         max_column_timestamp_utc: 2026-12-20 11:11:00+00:00
+[11:11:59]         now_variable_name: NOW
+[11:11:59]         now_timestamp: 2026-12-30T11:11:59.306954+00:00
+[11:11:59]         now_timestamp_utc: 2026-12-30 11:11:59.306954+00:00
+[11:11:59]         freshness: 10 days, 0:00:59.306954
+[11:11:59] Oops! 1 failures. 0 warnings. 0 errors. 8 pass.
+code de sortie : 2

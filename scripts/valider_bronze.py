@@ -1,6 +1,11 @@
 """Validation des données entrantes (Bronze) avec Great Expectations.
 
-Code de sortie 0 si les 8 attentes sont respectées, 1 sinon :
+Les seuils sont adaptés aux données réelles Online Retail II :
+annulations (factures « C... »), quantités négatives et clients
+manquants existent dans la source ; ils seront traités par dbt,
+mais le lot entrant doit rester dans des bornes plausibles.
+
+Code de sortie 0 si les 11 attentes sont respectées, 1 sinon :
 le pipeline s'arrête alors avant la transformation.
 """
 import os
@@ -12,12 +17,19 @@ os.environ.setdefault("GX_ANALYTICS_ENABLED", "false")
 import great_expectations as gx
 import pandas as pd
 
-VILLES_AUTORISEES = ["Tanger", "Tétouan", "Martil", "Chefchaouen", "Larache"]
+PAYS_AUTORISES = [
+    "Australia", "Austria", "Belgium", "Channel Islands", "Cyprus",
+    "Czech Republic", "Denmark", "EIRE", "Finland", "France", "Germany",
+    "Hong Kong", "Italy", "Japan", "Malta", "Netherlands", "Norway",
+    "Poland", "Portugal", "Spain", "Sweden", "Switzerland",
+    "United Kingdom", "Unspecified",
+]
 
 
 def main() -> int:
     chemin = Path(__file__).resolve().parent.parent / "data" / "ventes_brutes.csv"
-    df = pd.read_csv(chemin)
+    df = pd.read_csv(chemin, dtype={"facture": str, "code_produit": str})
+    df["date_facture"] = pd.to_datetime(df["date_facture"])
 
     contexte = gx.get_context(mode="ephemeral")
     source = contexte.data_sources.add_pandas("bronze")
@@ -28,18 +40,25 @@ def main() -> int:
 
     suite = contexte.suites.add(gx.ExpectationSuite(name="ventes_bronze"))
     attentes = [
-        gx.expectations.ExpectTableRowCountToBeBetween(min_value=1, max_value=100000),
-        gx.expectations.ExpectColumnValuesToNotBeNull(column="id_vente"),
-        gx.expectations.ExpectColumnValuesToBeUnique(column="id_vente"),
-        gx.expectations.ExpectColumnValuesToNotBeNull(column="client_id"),
-        gx.expectations.ExpectColumnValuesToNotBeNull(column="produit"),
-        gx.expectations.ExpectColumnValuesToBeBetween(column="quantite", min_value=1),
+        gx.expectations.ExpectTableRowCountToBeBetween(min_value=50000, max_value=100000),
+        gx.expectations.ExpectColumnValuesToNotBeNull(column="ligne_id"),
+        gx.expectations.ExpectColumnValuesToBeUnique(column="ligne_id"),
+        gx.expectations.ExpectColumnValuesToNotBeNull(column="facture"),
+        gx.expectations.ExpectColumnValuesToNotBeNull(column="code_produit"),
         gx.expectations.ExpectColumnValuesToBeBetween(
-            column="prix_unitaire", min_value=0.01
-        ),
+            column="quantite", min_value=-2000, max_value=20000),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="prix_unitaire", min_value=0, max_value=10000),
         gx.expectations.ExpectColumnValuesToBeInSet(
-            column="ville", value_set=VILLES_AUTORISEES
-        ),
+            column="pays", value_set=PAYS_AUTORISES),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="date_facture",
+            min_value=pd.Timestamp("2011-11-01"),
+            max_value=pd.Timestamp("2011-12-01")),
+        gx.expectations.ExpectColumnValuesToNotBeNull(
+            column="client_id", mostly=0.70),
+        gx.expectations.ExpectColumnValuesToNotBeNull(
+            column="description", mostly=0.99),
     ]
     for attente in attentes:
         suite.add_expectation(attente)

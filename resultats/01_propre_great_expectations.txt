@@ -1,15 +1,17 @@
-Mode propre : 250 lignes écrites dans ventes_brutes.csv
-Vente la plus récente : 2026-12-30 09:54:00
-Calculating Metrics:   0%|          | 0/47 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/47 [00:00<?, ?it/s]Calculating Metrics:   9%|▊         | 4/47 [00:00<00:00, 10343.54it/s]Calculating Metrics:   9%|▊         | 4/47 [00:00<00:00, 7493.17it/s] Calculating Metrics:  13%|█▎        | 6/47 [00:00<00:00, 10118.95it/s]Calculating Metrics:  13%|█▎        | 6/47 [00:00<00:00, 8716.95it/s] Calculating Metrics:  34%|███▍      | 16/47 [00:00<00:00, 6331.62it/s]Calculating Metrics:  34%|███▍      | 16/47 [00:00<00:00, 6043.12it/s]Calculating Metrics: 100%|██████████| 47/47 [00:00<00:00, 7698.68it/s]Calculating Metrics: 100%|██████████| 47/47 [00:00<00:00, 7595.16it/s]Calculating Metrics: 100%|██████████| 47/47 [00:00<00:00, 7552.38it/s]Calculating Metrics: 100%|██████████| 47/47 [00:00<00:00, 7491.54it/s]
+Mode propre : 84711 lignes réelles écrites dans ventes_brutes.csv
+Période des factures : 2011-11-01 08:16:00 -> 2011-11-30 17:42:00
+Date d'ingestion du lot : 2026-12-30 11:11:00
 [PASS] expect_table_row_count_to_be_between (table)
-[PASS] expect_column_values_to_not_be_null (id_vente)
-[PASS] expect_column_values_to_be_unique (id_vente)
-[PASS] expect_column_values_to_not_be_null (client_id)
-[PASS] expect_column_values_to_not_be_null (produit)
+[PASS] expect_column_values_to_not_be_null (ligne_id)
+[PASS] expect_column_values_to_be_unique (ligne_id)
+[PASS] expect_column_values_to_not_be_null (facture)
+[PASS] expect_column_values_to_not_be_null (code_produit)
 [PASS] expect_column_values_to_be_between (quantite)
 [PASS] expect_column_values_to_be_between (prix_unitaire)
-[PASS] expect_column_values_to_be_in_set (ville)
+[PASS] expect_column_values_to_be_in_set (pays)
+[PASS] expect_column_values_to_be_between (date_facture)
+[PASS] expect_column_values_to_not_be_null (client_id)
+[PASS] expect_column_values_to_not_be_null (description)
 
-Great Expectations : 8/8 attentes respectées
+Great Expectations : 11/11 attentes respectées
 Données Bronze ACCEPTÉES -> passage à dbt
-error uploading: HTTPSConnectionPool(host='posthog.greatexpectations.io', port=443): Max retries exceeded with url: /batch/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)')))

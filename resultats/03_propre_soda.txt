@@ -1,13 +1,14 @@
-[10:02:03] Soda Core 3.5.6
-[10:02:04] Scan summary:
-[10:02:04] 8/8 checks PASSED: 
-[10:02:04]     gold_ventes in warehouse
-[10:02:04]       row_count > 0 [PASSED]
-[10:02:04]       Schema Check [PASSED]
-[10:02:04]       freshness(date_vente) < 1d [PASSED]
-[10:02:04]       missing_count(client_id) = 0 [PASSED]
-[10:02:04]       missing_count(montant_total) = 0 [PASSED]
-[10:02:04]       invalid_count(montant_total) = 0 [PASSED]
-[10:02:04]       duplicate_count(id_vente) = 0 [PASSED]
-[10:02:04]       invalid_count(ville) = 0 [PASSED]
-[10:02:04] All is good. No failures. No warnings. No errors.
+[11:11:44] Soda Core 3.5.6
+[11:11:45] Scan summary:
+[11:11:45] 9/9 checks PASSED: 
+[11:11:45]     gold_ventes in warehouse
+[11:11:45]       row_count > 50000 [PASSED]
+[11:11:45]       Schema Check [PASSED]
+[11:11:45]       freshness(date_ingestion) < 1d [PASSED]
+[11:11:45]       missing_count(client_id) = 0 [PASSED]
+[11:11:45]       missing_count(montant_total) = 0 [PASSED]
+[11:11:45]       invalid_count(montant_total) = 0 [PASSED]
+[11:11:45]       duplicate_count(ligne_id) = 0 [PASSED]
+[11:11:45]       invalid_count(quantite) = 0 [PASSED]
+[11:11:45]       invalid_count(pays) = 0 [PASSED]
+[11:11:45] All is good. No failures. No warnings. No errors.

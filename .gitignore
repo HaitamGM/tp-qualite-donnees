@@ -3,3 +3,5 @@ __pycache__/
 tp_dbt/target/
 tp_dbt/logs/
 data/warehouse.duckdb
+data/ventes_brutes.csv
+data/gold_ventes.csv

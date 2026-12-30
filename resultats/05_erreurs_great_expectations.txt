@@ -1,12 +1,18 @@
-Calculating Metrics:   0%|          | 0/47 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/47 [00:00<?, ?it/s]Calculating Metrics:   9%|▊         | 4/47 [00:00<00:00, 9039.45it/s]Calculating Metrics:   9%|▊         | 4/47 [00:00<00:00, 6553.60it/s]Calculating Metrics:  13%|█▎        | 6/47 [00:00<00:00, 8786.95it/s]Calculating Metrics:  13%|█▎        | 6/47 [00:00<00:00, 7388.67it/s]Calculating Metrics:  34%|███▍      | 16/47 [00:00<00:00, 5689.12it/s]Calculating Metrics:  34%|███▍      | 16/47 [00:00<00:00, 5395.04it/s]Calculating Metrics: 100%|██████████| 47/47 [00:00<00:00, 6818.36it/s]Calculating Metrics: 100%|██████████| 47/47 [00:00<00:00, 6703.13it/s]Calculating Metrics: 100%|██████████| 47/47 [00:00<00:00, 6657.18it/s]Calculating Metrics: 100%|██████████| 47/47 [00:00<00:00, 6589.75it/s]
+Mode erreurs : 84712 lignes réelles écrites dans ventes_brutes.csv
+Période des factures : 2011-11-01 08:16:00 -> 2020-01-01 00:00:00
+Date d'ingestion du lot : 2026-12-30 11:11:00
 [PASS] expect_table_row_count_to_be_between (table)
-[PASS] expect_column_values_to_not_be_null (id_vente)
-[FAIL] expect_column_values_to_be_unique (id_vente)
-[FAIL] expect_column_values_to_not_be_null (client_id)
-[PASS] expect_column_values_to_not_be_null (produit)
+[PASS] expect_column_values_to_not_be_null (ligne_id)
+[FAIL] expect_column_values_to_be_unique (ligne_id)
+[FAIL] expect_column_values_to_not_be_null (facture)
+[PASS] expect_column_values_to_not_be_null (code_produit)
 [FAIL] expect_column_values_to_be_between (quantite)
 [FAIL] expect_column_values_to_be_between (prix_unitaire)
-[FAIL] expect_column_values_to_be_in_set (ville)
+[FAIL] expect_column_values_to_be_in_set (pays)
+[FAIL] expect_column_values_to_be_between (date_facture)
+[PASS] expect_column_values_to_not_be_null (client_id)
+[PASS] expect_column_values_to_not_be_null (description)
 
-Great Expectations : 3/8 attentes respectées
+Great Expectations : 5/11 attentes respectées
 Données Bronze REJETÉES -> pipeline interrompu, alerte au Data Engineer
+code de sortie : 1

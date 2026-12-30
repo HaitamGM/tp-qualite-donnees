@@ -1,45 +1,42 @@
-[0m10:00:57  Running with dbt=1.8.9
-[0m10:00:57  Registered adapter: duckdb=1.8.4
-[0m10:00:57  Unable to do partial parsing because saved manifest not found. Starting full parse.
-[0m10:00:58  [[33mWARNING[0m]: Deprecated functionality
-The `tests` config has been renamed to `data_tests`. Please see
-https://docs.getdbt.com/docs/build/data-tests#new-data_tests-syntax for more
-information.
-[0m10:00:58  Found 2 models, 6 data tests, 426 macros
-[0m10:00:58  
-[0m10:00:58  Concurrency: 1 threads (target='dev')
-[0m10:00:58  
-[0m10:00:58  1 of 2 START sql view model main.stg_ventes .................................... [RUN]
-[0m10:00:58  1 of 2 OK created sql view model main.stg_ventes ............................... [[32mOK[0m in 0.12s]
-[0m10:00:58  2 of 2 START sql table model main.gold_ventes .................................. [RUN]
-[0m10:00:59  2 of 2 OK created sql table model main.gold_ventes ............................. [[32mOK[0m in 0.11s]
-[0m10:00:59  
-[0m10:00:59  Finished running 1 view model, 1 table model in 0 hours 0 minutes and 0.44 seconds (0.44s).
-[0m10:00:59  
-[0m10:00:59  [32mCompleted successfully[0m
-[0m10:00:59  
-[0m10:00:59  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 TOTAL=2
-[0m10:01:05  Running with dbt=1.8.9
-[0m10:01:05  Registered adapter: duckdb=1.8.4
-[0m10:01:05  Found 2 models, 6 data tests, 426 macros
-[0m10:01:05  
-[0m10:01:06  Concurrency: 1 threads (target='dev')
-[0m10:01:06  
-[0m10:01:06  1 of 6 START test accepted_values_gold_ventes_ville__Tanger__T_touan__Martil__Chefchaouen__Larache  [RUN]
-[0m10:01:06  1 of 6 PASS accepted_values_gold_ventes_ville__Tanger__T_touan__Martil__Chefchaouen__Larache  [[32mPASS[0m in 0.05s]
-[0m10:01:06  2 of 6 START test not_null_gold_ventes_client_id ............................... [RUN]
-[0m10:01:06  2 of 6 PASS not_null_gold_ventes_client_id ..................................... [[32mPASS[0m in 0.02s]
-[0m10:01:06  3 of 6 START test not_null_gold_ventes_date_vente .............................. [RUN]
-[0m10:01:06  3 of 6 PASS not_null_gold_ventes_date_vente .................................... [[32mPASS[0m in 0.02s]
-[0m10:01:06  4 of 6 START test not_null_gold_ventes_id_vente ................................ [RUN]
-[0m10:01:06  4 of 6 PASS not_null_gold_ventes_id_vente ...................................... [[32mPASS[0m in 0.02s]
-[0m10:01:06  5 of 6 START test not_null_gold_ventes_montant_total ........................... [RUN]
-[0m10:01:06  5 of 6 PASS not_null_gold_ventes_montant_total ................................. [[32mPASS[0m in 0.02s]
-[0m10:01:06  6 of 6 START test unique_gold_ventes_id_vente .................................. [RUN]
-[0m10:01:06  6 of 6 PASS unique_gold_ventes_id_vente ........................................ [[32mPASS[0m in 0.02s]
-[0m10:01:06  
-[0m10:01:06  Finished running 6 data tests in 0 hours 0 minutes and 0.27 seconds (0.27s).
-[0m10:01:06  
-[0m10:01:06  [32mCompleted successfully[0m
-[0m10:01:06  
-[0m10:01:06  Done. PASS=6 WARN=0 ERROR=0 SKIP=0 TOTAL=6
+11:11:40  Running with dbt=1.8.9
+11:11:40  Registered adapter: duckdb=1.8.4
+11:11:41  Found 2 models, 7 data tests, 426 macros
+11:11:41  
+11:11:41  Concurrency: 1 threads (target='dev')
+11:11:41  
+11:11:41  1 of 2 START sql view model main.stg_ventes .................................... [RUN]
+11:11:41  1 of 2 OK created sql view model main.stg_ventes ............................... [OK in 0.23s]
+11:11:41  2 of 2 START sql table model main.gold_ventes .................................. [RUN]
+11:11:41  2 of 2 OK created sql table model main.gold_ventes ............................. [OK in 0.48s]
+11:11:41  
+11:11:41  Finished running 1 view model, 1 table model in 0 hours 0 minutes and 0.89 seconds (0.89s).
+11:11:41  
+11:11:41  Completed successfully
+11:11:41  
+11:11:41  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 TOTAL=2
+11:11:43  Running with dbt=1.8.9
+11:11:43  Registered adapter: duckdb=1.8.4
+11:11:43  Found 2 models, 7 data tests, 426 macros
+11:11:43  
+11:11:44  Concurrency: 1 threads (target='dev')
+11:11:44  
+11:11:44  1 of 7 START test accepted_values_gold_ventes_pays__Australia__Austria__Belgium__Channel_Islands__Cyprus__Czech_Republic__Denmark__EIRE__Finland__France__Germany__Hong_Kong__Italy__Japan__Malta__Netherlands__Norway__Poland__Portugal__Spain__Sweden__Switzerland__United_Kingdom__Unspecified  [RUN]
+11:11:44  1 of 7 PASS accepted_values_gold_ventes_pays__Australia__Austria__Belgium__Channel_Islands__Cyprus__Czech_Republic__Denmark__EIRE__Finland__France__Germany__Hong_Kong__Italy__Japan__Malta__Netherlands__Norway__Poland__Portugal__Spain__Sweden__Switzerland__United_Kingdom__Unspecified  [PASS in 0.06s]
+11:11:44  2 of 7 START test not_null_gold_ventes_client_id ............................... [RUN]
+11:11:44  2 of 7 PASS not_null_gold_ventes_client_id ..................................... [PASS in 0.03s]
+11:11:44  3 of 7 START test not_null_gold_ventes_date_facture ............................ [RUN]
+11:11:44  3 of 7 PASS not_null_gold_ventes_date_facture .................................. [PASS in 0.02s]
+11:11:44  4 of 7 START test not_null_gold_ventes_facture ................................. [RUN]
+11:11:44  4 of 7 PASS not_null_gold_ventes_facture ....................................... [PASS in 0.02s]
+11:11:44  5 of 7 START test not_null_gold_ventes_ligne_id ................................ [RUN]
+11:11:44  5 of 7 PASS not_null_gold_ventes_ligne_id ...................................... [PASS in 0.02s]
+11:11:44  6 of 7 START test not_null_gold_ventes_montant_total ........................... [RUN]
+11:11:44  6 of 7 PASS not_null_gold_ventes_montant_total ................................. [PASS in 0.02s]
+11:11:44  7 of 7 START test unique_gold_ventes_ligne_id .................................. [RUN]
+11:11:44  7 of 7 PASS unique_gold_ventes_ligne_id ........................................ [PASS in 0.03s]
+11:11:44  
+11:11:44  Finished running 7 data tests in 0 hours 0 minutes and 0.33 seconds (0.33s).
+11:11:44  
+11:11:44  Completed successfully
+11:11:44  
+11:11:44  Done. PASS=7 WARN=0 ERROR=0 SKIP=0 TOTAL=7

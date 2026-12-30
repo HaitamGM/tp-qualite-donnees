@@ -1,21 +1,28 @@
 checks for gold_ventes:
-  # Volume
-  - row_count > 0
-  # Fraîcheur : la vente la plus récente doit dater de moins d'un jour
-  - freshness(date_vente) < 1d
+  # Volume : le lot de novembre 2011 doit contenir plus de 50 000 lignes Gold
+  - row_count > 50000
+  # Fraîcheur : le lot doit avoir été ingéré il y a moins d'un jour
+  - freshness(date_ingestion) < 1d
   # Complétude
   - missing_count(client_id) = 0
   - missing_count(montant_total) = 0
   # Unicité
-  - duplicate_count(id_vente) = 0
+  - duplicate_count(ligne_id) = 0
   # Validité
   - invalid_count(montant_total) = 0:
       valid min: 0.01
-  - invalid_count(ville) = 0:
-      valid values: ["Tanger", "Tétouan", "Martil", "Chefchaouen", "Larache"]
+  - invalid_count(quantite) = 0:
+      valid min: 1
+  - invalid_count(pays) = 0:
+      valid values: ["Australia", "Austria", "Belgium", "Channel Islands",
+                     "Cyprus", "Czech Republic", "Denmark", "EIRE", "Finland",
+                     "France", "Germany", "Hong Kong", "Italy", "Japan",
+                     "Malta", "Netherlands", "Norway", "Poland", "Portugal",
+                     "Spain", "Sweden", "Switzerland", "United Kingdom",
+                     "Unspecified"]
   # Schéma
   - schema:
       fail:
         when required column missing:
-          [id_vente, client_id, produit, ville, quantite,
-           prix_unitaire, montant_total, date_vente]
+          [ligne_id, facture, client_id, code_produit, description, pays,
+           quantite, prix_unitaire, montant_total, date_facture, date_ingestion]

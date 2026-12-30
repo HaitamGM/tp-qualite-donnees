@@ -1,9 +1,10 @@
-Export Power BI : 250 lignes -> gold_ventes.csv
-Chiffre d'affaires total : 2,106,822.67 MAD | Panier moyen : 8,427.29 MAD
+Export Power BI : 83369 lignes -> gold_ventes.csv
+Chiffre d'affaires total : 1,509,496.33 GBP | 2769 factures | Panier moyen par facture : 545.14 GBP
 
-Chiffre d'affaires par ville :
-  Tanger           47 ventes     486,268.53 MAD
-  Larache          50 ventes     480,873.32 MAD
-  Martil           56 ventes     466,356.53 MAD
-  Tétouan          54 ventes     397,444.96 MAD
-  Chefchaouen      43 ventes     275,879.33 MAD
+Chiffre d'affaires par pays (top 6) :
+  United Kingdom    77475 lignes   1,325,346.21 GBP
+  France             1544 lignes      31,758.71 GBP
+  EIRE               1070 lignes      30,738.43 GBP
+  Germany            1094 lignes      28,025.02 GBP
+  Netherlands         225 lignes      25,874.01 GBP
+  Spain               304 lignes       8,678.96 GBP
