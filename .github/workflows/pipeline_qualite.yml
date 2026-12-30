@@ -1,0 +1,53 @@
+name: Pipeline de qualité des données
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 7 * * *"   # tous les jours à 07:00 UTC (08:00 au Maroc)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Jeu de données à générer"
+        type: choice
+        options: [propre, erreurs, anciennes]
+        default: propre
+
+jobs:
+  controles-qualite:
+    runs-on: ubuntu-latest
+    env:
+      DO_NOT_TRACK: "1"
+      GX_ANALYTICS_ENABLED: "false"
+      SODA_TELEMETRY_ENABLED: "false"
+      DBT_SEND_ANONYMOUS_USAGE_STATS: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les outils
+        run: pip install -r requirements.txt
+      - name: Générer les données brutes (Bronze)
+        run: python scripts/generer_donnees.py ${{ inputs.mode || 'propre' }}
+      - name: Valider les données entrantes (Great Expectations)
+        run: python scripts/valider_bronze.py
+      - name: Transformer les données (dbt)
+        working-directory: tp_dbt
+        run: dbt run --profiles-dir .
+      - name: Tester les modèles (dbt test)
+        working-directory: tp_dbt
+        run: dbt test --profiles-dir .
+      - name: Surveiller la qualité (Soda)
+        working-directory: soda
+        run: soda scan -d warehouse -c configuration.yml checks.yml
+      - name: Exporter les données conformes pour Power BI
+        run: python scripts/exporter_gold.py
+      - name: Publier le fichier Gold
+        uses: actions/upload-artifact@v4
+        with:
+          name: gold_ventes
+          path: data/gold_ventes.csv
+      - name: Alerte au Data Engineer
+        if: failure()
+        run: echo "::error::Anomalie de qualité détectée - le reporting n'est pas mis à jour."
