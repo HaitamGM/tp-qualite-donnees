@@ -1,0 +1,12 @@
+Calculating Metrics:   0%|          | 0/47 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/47 [00:00<?, ?it/s]Calculating Metrics:   9%|▊         | 4/47 [00:00<00:00, 9039.45it/s]Calculating Metrics:   9%|▊         | 4/47 [00:00<00:00, 6553.60it/s]Calculating Metrics:  13%|█▎        | 6/47 [00:00<00:00, 8786.95it/s]Calculating Metrics:  13%|█▎        | 6/47 [00:00<00:00, 7388.67it/s]Calculating Metrics:  34%|███▍      | 16/47 [00:00<00:00, 5689.12it/s]Calculating Metrics:  34%|███▍      | 16/47 [00:00<00:00, 5395.04it/s]Calculating Metrics: 100%|██████████| 47/47 [00:00<00:00, 6818.36it/s]Calculating Metrics: 100%|██████████| 47/47 [00:00<00:00, 6703.13it/s]Calculating Metrics: 100%|██████████| 47/47 [00:00<00:00, 6657.18it/s]Calculating Metrics: 100%|██████████| 47/47 [00:00<00:00, 6589.75it/s]
+[PASS] expect_table_row_count_to_be_between (table)
+[PASS] expect_column_values_to_not_be_null (id_vente)
+[FAIL] expect_column_values_to_be_unique (id_vente)
+[FAIL] expect_column_values_to_not_be_null (client_id)
+[PASS] expect_column_values_to_not_be_null (produit)
+[FAIL] expect_column_values_to_be_between (quantite)
+[FAIL] expect_column_values_to_be_between (prix_unitaire)
+[FAIL] expect_column_values_to_be_in_set (ville)
+
+Great Expectations : 3/8 attentes respectées
+Données Bronze REJETÉES -> pipeline interrompu, alerte au Data Engineer

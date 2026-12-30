@@ -1,0 +1,7 @@
+tp_qualite_donnees:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/warehouse.duckdb
+      threads: 1

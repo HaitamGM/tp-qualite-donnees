@@ -1,0 +1,251 @@
+id_vente,client_id,produit,ville,quantite,prix_unitaire,date_vente
+1,C073,Écran,Larache,2,2669.0,2026-12-29 18:21:00
+2,C070,Écran,Tanger,2,1765.92,2026-12-29 18:21:00
+3,C034,Imprimante,Martil,4,2074.59,2026-12-29 17:59:00
+4,C045,Clavier,Martil,2,170.51,2026-12-30 06:26:00
+5,C053,Imprimante,Martil,4,920.02,2026-12-30 00:18:00
+6,C046,Smartphone,Larache,1,5487.45,2026-12-30 02:54:00
+7,C009,Ordinateur portable,Tétouan,5,7803.95,2026-12-29 17:53:00
+8,C002,Casque audio,Tétouan,2,857.21,2026-12-30 03:59:00
+9,C038,Clavier,Chefchaouen,2,692.78,2026-12-30 03:37:00
+10,C055,Smartphone,Tanger,3,6047.6,2026-12-29 22:47:00
+11,C080,Clavier,Chefchaouen,4,545.8,2026-12-29 23:16:00
+12,C080,Imprimante,Martil,4,2312.66,2026-12-29 19:51:00
+13,C080,Imprimante,Tétouan,4,1097.06,2026-12-29 17:12:00
+14,C009,Écran,Tétouan,5,2468.79,2026-12-30 02:45:00
+15,C018,Smartphone,Larache,4,5191.04,2026-12-29 22:46:00
+16,C064,Ordinateur portable,Larache,1,9916.89,2026-12-30 07:10:00
+17,C046,Smartphone,Tétouan,2,2269.84,2026-12-30 03:24:00
+18,C061,Tablette,Tétouan,1,2260.4,2026-12-30 00:57:00
+19,C062,Écran,Tanger,4,3304.89,2026-12-29 17:12:00
+20,C046,Imprimante,Martil,3,1441.4,2026-12-30 07:06:00
+21,C009,Smartphone,Tétouan,4,2607.3,2026-12-29 17:28:00
+22,C024,Ordinateur portable,Martil,3,10831.03,2026-12-29 20:12:00
+23,C048,Smartphone,Martil,3,4325.45,2026-12-30 06:31:00
+24,C030,Tablette,Martil,3,1696.06,2026-12-30 02:37:00
+25,C066,Clavier,Martil,3,441.63,2026-12-29 19:33:00
+26,C048,Écran,Tanger,4,1240.48,2026-12-30 08:18:00
+27,C069,Imprimante,Larache,1,2660.15,2026-12-30 08:03:00
+28,C012,Souris,Tétouan,1,224.77,2026-12-30 09:49:00
+29,C065,Clavier,Chefchaouen,4,729.55,2026-12-30 09:11:00
+30,C026,Tablette,Tanger,1,3042.22,2026-12-30 09:11:00
+31,C071,Souris,Chefchaouen,2,217.17,2026-12-30 01:09:00
+32,C034,Tablette,Larache,1,3830.57,2026-12-29 23:49:00
+33,C058,Souris,Martil,2,586.75,2026-12-29 20:04:00
+34,C066,Smartphone,Larache,3,8088.97,2026-12-29 20:13:00
+35,C068,Casque audio,Chefchaouen,5,591.97,2026-12-30 04:44:00
+36,C036,Clavier,Chefchaouen,1,320.18,2026-12-30 06:43:00
+37,C074,Clavier,Chefchaouen,2,548.38,2026-12-29 23:10:00
+38,C036,Casque audio,Tétouan,1,979.56,2026-12-30 05:18:00
+39,C008,Imprimante,Chefchaouen,3,1311.54,2026-12-29 23:58:00
+40,C001,Imprimante,Larache,5,1597.65,2026-12-30 04:57:00
+41,C032,Tablette,Tanger,5,2016.4,2026-12-30 04:42:00
+42,C048,Tablette,Tanger,2,3786.54,2026-12-30 00:47:00
+43,C040,Imprimante,Martil,5,2482.49,2026-12-29 18:13:00
+44,C073,Imprimante,Martil,4,2009.43,2026-12-30 00:18:00
+45,C040,Casque audio,Tanger,4,1283.81,2026-12-29 17:40:00
+46,C061,Smartphone,Martil,5,2089.57,2026-12-29 18:45:00
+47,C016,Ordinateur portable,Tétouan,1,10567.03,2026-12-30 02:46:00
+48,C062,Ordinateur portable,Tétouan,3,7760.3,2026-12-29 22:27:00
+49,C023,Ordinateur portable,Chefchaouen,2,4608.77,2026-12-29 22:40:00
+50,C003,Smartphone,Larache,2,6785.56,2026-12-29 16:47:00
+51,C051,Écran,Martil,1,1697.24,2026-12-29 21:48:00
+52,C049,Souris,Tétouan,3,534.46,2026-12-29 19:33:00
+53,C003,Écran,Tétouan,4,3245.87,2026-12-30 00:38:00
+54,C040,Clavier,Martil,1,511.13,2026-12-30 08:47:00
+55,C008,Clavier,Tétouan,3,685.51,2026-12-30 05:54:00
+56,C055,Tablette,Chefchaouen,2,2645.42,2026-12-30 01:05:00
+57,C030,Clavier,Tétouan,5,632.7,2026-12-29 22:49:00
+58,C009,Ordinateur portable,Larache,2,11190.31,2026-12-30 06:45:00
+59,C043,Smartphone,Tétouan,2,3784.92,2026-12-29 16:58:00
+60,C035,Tablette,Larache,5,2840.07,2026-12-29 23:32:00
+61,C065,Tablette,Tanger,2,3055.43,2026-12-30 04:35:00
+62,C036,Souris,Larache,5,427.04,2026-12-30 04:37:00
+63,C039,Souris,Tétouan,3,129.03,2026-12-29 16:57:00
+64,C067,Ordinateur portable,Martil,5,5639.94,2026-12-29 16:49:00
+65,C011,Ordinateur portable,Martil,5,9260.1,2026-12-29 23:27:00
+66,C074,Casque audio,Larache,3,259.82,2026-12-30 09:52:00
+67,C015,Ordinateur portable,Tanger,4,11481.84,2026-12-29 17:47:00
+68,C069,Imprimante,Chefchaouen,2,1247.87,2026-12-29 21:40:00
+69,C006,Ordinateur portable,Tanger,4,11944.94,2026-12-30 03:13:00
+70,C012,Casque audio,Chefchaouen,1,1762.72,2026-12-30 08:07:00
+71,C013,Souris,Chefchaouen,1,530.32,2026-12-29 22:41:00
+72,C062,Imprimante,Larache,3,1823.68,2026-12-30 07:04:00
+73,C066,Ordinateur portable,Larache,4,11127.22,2026-12-30 07:29:00
+74,C041,Casque audio,Larache,3,1486.04,2026-12-29 23:28:00
+75,C006,Tablette,Tétouan,3,1998.53,2026-12-30 01:58:00
+76,C027,Casque audio,Martil,4,1783.12,2026-12-30 06:57:00
+77,C032,Ordinateur portable,Tanger,5,6508.62,2026-12-29 23:28:00
+78,C067,Clavier,Tanger,3,450.26,2026-12-30 03:04:00
+79,C052,Smartphone,Chefchaouen,5,3723.59,2026-12-30 02:16:00
+80,C049,Souris,Tétouan,4,399.77,2026-12-29 23:15:00
+81,C028,Smartphone,Martil,4,4652.2,2026-12-30 01:24:00
+82,C039,Smartphone,Tétouan,2,7752.05,2026-12-30 06:26:00
+83,C009,Souris,Chefchaouen,3,449.06,2026-12-30 09:47:00
+84,C002,Écran,Martil,3,911.03,2026-12-29 22:49:00
+85,C076,Écran,Martil,3,3359.61,2026-12-30 07:42:00
+86,C051,Ordinateur portable,Martil,3,9647.98,2026-12-30 00:15:00
+87,C023,Souris,Tanger,1,489.87,2026-12-30 02:25:00
+88,C060,Écran,Tanger,2,1655.65,2026-12-29 17:32:00
+89,C005,Souris,Chefchaouen,5,441.16,2026-12-29 21:27:00
+90,C071,Imprimante,Martil,5,2580.49,2026-12-29 23:05:00
+91,C064,Écran,Tétouan,1,1034.59,2026-12-29 19:57:00
+92,C043,Smartphone,Martil,4,2963.83,2026-12-29 22:23:00
+93,C010,Casque audio,Chefchaouen,1,432.6,2026-12-29 22:18:00
+94,C076,Imprimante,Larache,2,1458.22,2026-12-30 00:52:00
+95,C066,Imprimante,Larache,4,2128.98,2026-12-29 23:11:00
+96,C072,Imprimante,Larache,3,2576.2,2026-12-29 19:47:00
+97,C010,Clavier,Tanger,2,465.44,2026-12-29 20:47:00
+98,C014,Smartphone,Larache,4,4432.82,2026-12-29 18:56:00
+99,C067,Clavier,Tétouan,1,217.76,2026-12-29 17:54:00
+100,C056,Casque audio,Tétouan,1,1058.79,2026-12-29 21:00:00
+101,C065,Souris,Chefchaouen,1,461.11,2026-12-30 05:32:00
+102,C061,Ordinateur portable,Tanger,2,11194.77,2026-12-29 23:12:00
+103,C041,Imprimante,Tanger,2,2710.13,2026-12-29 23:32:00
+104,C032,Tablette,Larache,2,3589.86,2026-12-30 02:02:00
+105,C038,Casque audio,Chefchaouen,4,993.64,2026-12-29 20:17:00
+106,C070,Souris,Tétouan,4,570.37,2026-12-30 02:58:00
+107,C027,Imprimante,Chefchaouen,3,2762.07,2026-12-30 09:17:00
+108,C023,Imprimante,Chefchaouen,5,1512.08,2026-12-30 08:30:00
+109,C045,Tablette,Larache,4,3633.98,2026-12-30 07:48:00
+110,C015,Imprimante,Tétouan,4,2169.67,2026-12-30 00:35:00
+111,C026,Écran,Larache,5,1911.59,2026-12-29 20:19:00
+112,C005,Écran,Tanger,4,3046.81,2026-12-30 06:17:00
+113,C057,Clavier,Martil,4,774.29,2026-12-30 03:59:00
+114,C033,Imprimante,Tétouan,2,2739.22,2026-12-30 00:32:00
+115,C030,Casque audio,Tétouan,1,627.74,2026-12-30 07:23:00
+116,C041,Ordinateur portable,Martil,1,8668.46,2026-12-30 07:10:00
+117,C019,Casque audio,Martil,2,1411.52,2026-12-29 22:18:00
+118,C051,Casque audio,Martil,1,1727.52,2026-12-30 03:01:00
+119,C012,Écran,Tanger,1,3369.05,2026-12-29 22:00:00
+120,C018,Casque audio,Martil,1,984.25,2026-12-30 08:58:00
+121,C035,Ordinateur portable,Chefchaouen,3,11622.74,2026-12-29 18:37:00
+122,C021,Souris,Tétouan,1,338.75,2026-12-30 05:35:00
+123,C054,Smartphone,Larache,2,8931.89,2026-12-29 19:46:00
+124,C021,Casque audio,Larache,5,1028.38,2026-12-29 20:09:00
+125,C062,Écran,Chefchaouen,3,2655.0,2026-12-29 18:46:00
+126,C045,Souris,Martil,2,142.17,2026-12-29 22:14:00
+127,C018,Clavier,Martil,3,690.5,2026-12-29 18:20:00
+128,C017,Smartphone,Chefchaouen,1,7360.12,2026-12-30 00:59:00
+129,C015,Écran,Larache,3,2498.35,2026-12-30 01:54:00
+130,C029,Imprimante,Tanger,1,1865.25,2026-12-29 20:15:00
+131,C006,Écran,Martil,3,1067.04,2026-12-30 07:32:00
+132,C053,Smartphone,Tétouan,1,1996.29,2026-12-30 00:12:00
+133,C062,Smartphone,Tétouan,2,5425.13,2026-12-30 00:05:00
+134,C060,Casque audio,Tanger,3,387.35,2026-12-29 19:28:00
+135,C003,Smartphone,Tanger,4,4295.39,2026-12-30 07:52:00
+136,C021,Clavier,Larache,2,160.41,2026-12-30 06:06:00
+137,C076,Clavier,Tanger,2,690.99,2026-12-29 21:55:00
+138,C026,Souris,Larache,4,114.25,2026-12-29 18:26:00
+139,C010,Clavier,Tétouan,3,495.81,2026-12-30 00:09:00
+140,C036,Smartphone,Martil,1,2797.12,2026-12-29 16:08:00
+141,C041,Clavier,Tanger,2,427.87,2026-12-30 09:51:00
+142,C010,Smartphone,Larache,1,7419.78,2026-12-30 08:25:00
+143,C008,Smartphone,Larache,2,5117.64,2026-12-29 17:04:00
+144,C013,Ordinateur portable,Martil,5,7096.02,2026-12-29 22:58:00
+145,C067,Imprimante,Larache,2,782.46,2026-12-29 21:14:00
+146,C038,Souris,Martil,3,518.85,2026-12-30 03:55:00
+147,C003,Écran,Chefchaouen,2,2060.09,2026-12-30 03:51:00
+148,C064,Casque audio,Tétouan,3,1138.27,2026-12-30 00:41:00
+149,C002,Ordinateur portable,Tanger,1,11946.43,2026-12-29 22:22:00
+150,C078,Écran,Larache,3,1161.72,2026-12-30 08:32:00
+151,C063,Souris,Martil,3,115.45,2026-12-29 18:00:00
+152,C058,Clavier,Larache,1,469.16,2026-12-30 04:20:00
+153,C040,Casque audio,Chefchaouen,1,955.22,2026-12-30 06:09:00
+154,C039,Smartphone,Tanger,2,4607.8,2026-12-29 16:12:00
+155,C060,Souris,Martil,3,395.28,2026-12-30 02:35:00
+156,C044,Ordinateur portable,Chefchaouen,1,9213.74,2026-12-29 23:48:00
+157,C023,Clavier,Chefchaouen,4,465.93,2026-12-29 19:51:00
+158,C059,Imprimante,Tétouan,1,1496.46,2026-12-29 16:33:00
+159,C067,Casque audio,Tétouan,4,296.78,2026-12-29 22:43:00
+160,C012,Souris,Martil,3,255.19,2026-12-29 23:20:00
+161,C018,Clavier,Tétouan,4,553.6,2026-12-29 23:51:00
+162,C027,Smartphone,Tanger,1,7758.58,2026-12-30 04:11:00
+163,C010,Écran,Tétouan,5,3145.25,2026-12-30 07:18:00
+164,C033,Souris,Tanger,1,579.74,2026-12-30 09:17:00
+165,C031,Souris,Tétouan,1,124.8,2026-12-30 03:55:00
+166,C075,Écran,Tétouan,3,1251.19,2026-12-29 20:24:00
+167,C016,Smartphone,Tanger,5,3631.16,2026-12-29 19:31:00
+168,C079,Écran,Martil,4,1681.21,2026-12-30 02:14:00
+169,C030,Imprimante,Chefchaouen,5,2087.8,2026-12-29 16:01:00
+170,C065,Écran,Chefchaouen,3,2971.01,2026-12-30 09:44:00
+171,C013,Écran,Larache,5,1856.22,2026-12-29 21:11:00
+172,C004,Souris,Larache,2,331.03,2026-12-30 00:13:00
+173,C045,Souris,Tétouan,5,354.29,2026-12-29 20:25:00
+174,C049,Smartphone,Tanger,5,7719.88,2026-12-30 02:23:00
+175,C055,Imprimante,Chefchaouen,4,1741.6,2026-12-29 22:57:00
+176,C080,Casque audio,Larache,4,1478.81,2026-12-30 08:51:00
+177,C056,Imprimante,Tanger,3,1461.81,2026-12-30 07:56:00
+178,C051,Casque audio,Martil,5,445.92,2026-12-30 09:49:00
+179,C040,Casque audio,Larache,3,944.39,2026-12-30 00:40:00
+180,C046,Casque audio,Chefchaouen,5,1587.59,2026-12-29 16:20:00
+181,C021,Écran,Martil,5,3403.05,2026-12-30 09:20:00
+182,C066,Écran,Larache,1,2414.35,2026-12-30 02:26:00
+183,C028,Imprimante,Chefchaouen,5,1858.09,2026-12-30 02:42:00
+184,C024,Écran,Tanger,2,1304.05,2026-12-30 07:45:00
+185,C038,Casque audio,Chefchaouen,4,1170.63,2026-12-29 23:14:00
+186,C077,Tablette,Tanger,1,3204.03,2026-12-29 15:54:00
+187,C011,Clavier,Larache,5,649.0,2026-12-30 09:16:00
+188,C079,Souris,Larache,5,86.93,2026-12-29 18:35:00
+189,C007,Clavier,Martil,2,409.1,2026-12-29 18:00:00
+190,C025,Imprimante,Martil,3,1577.58,2026-12-30 02:44:00
+191,C006,Casque audio,Tanger,4,1074.26,2026-12-30 05:53:00
+192,C038,Casque audio,Martil,3,880.28,2026-12-30 02:29:00
+193,C008,Smartphone,Tanger,4,6040.17,2026-12-29 18:28:00
+194,C026,Tablette,Tétouan,4,1246.82,2026-12-29 18:16:00
+195,C031,Smartphone,Tétouan,5,5593.71,2026-12-30 06:13:00
+196,C066,Ordinateur portable,Larache,4,7865.18,2026-12-29 19:56:00
+197,C038,Imprimante,Martil,4,2003.04,2026-12-30 09:49:00
+198,C040,Souris,Larache,4,515.03,2026-12-30 05:19:00
+199,C040,Clavier,Tanger,3,586.18,2026-12-30 00:23:00
+200,C042,Imprimante,Tanger,2,1888.79,2026-12-30 09:53:00
+201,C003,Clavier,Tétouan,5,419.4,2026-12-30 00:20:00
+202,C047,Imprimante,Tanger,2,1802.4,2026-12-30 08:59:00
+203,C052,Ordinateur portable,Larache,3,6755.69,2026-12-29 17:14:00
+204,C068,Smartphone,Tétouan,1,3004.27,2026-12-29 21:30:00
+205,C070,Écran,Larache,1,3380.71,2026-12-29 19:14:00
+206,C080,Écran,Martil,5,2508.44,2026-12-30 04:42:00
+207,C031,Smartphone,Tétouan,4,6648.57,2026-12-30 08:44:00
+208,C035,Souris,Chefchaouen,2,163.48,2026-12-29 21:56:00
+209,C061,Tablette,Martil,5,3112.99,2026-12-30 03:34:00
+210,C048,Souris,Tanger,2,245.49,2026-12-29 18:09:00
+211,C043,Casque audio,Larache,5,871.63,2026-12-29 21:38:00
+212,C023,Ordinateur portable,Chefchaouen,2,8933.37,2026-12-29 23:49:00
+213,C050,Clavier,Martil,3,386.9,2026-12-30 09:57:00
+214,C019,Écran,Martil,5,1322.6,2026-12-29 16:47:00
+215,C019,Casque audio,Tétouan,5,520.84,2026-12-30 04:20:00
+216,C036,Écran,Chefchaouen,5,1797.82,2026-12-30 03:13:00
+217,C041,Smartphone,Tanger,2,8949.64,2026-12-30 07:18:00
+218,C042,Ordinateur portable,Tanger,4,9947.11,2026-12-30 06:39:00
+219,C061,Souris,Larache,3,507.96,2026-12-30 04:55:00
+220,C039,Écran,Tétouan,5,2502.03,2026-12-29 18:33:00
+221,C067,Imprimante,Chefchaouen,5,1293.32,2026-12-30 08:06:00
+222,C011,Écran,Tétouan,4,2832.92,2026-12-30 05:18:00
+223,C027,Écran,Tanger,1,1326.41,2026-12-30 03:48:00
+224,C043,Tablette,Larache,5,2009.08,2026-12-29 20:07:00
+225,C080,Ordinateur portable,Larache,5,7414.96,2026-12-29 20:44:00
+226,C010,Souris,Tanger,1,334.01,2026-12-30 02:15:00
+227,C006,Tablette,Tétouan,4,4486.34,2026-12-30 07:38:00
+228,C010,Ordinateur portable,Tanger,4,5340.23,2026-12-29 19:16:00
+229,C067,Casque audio,Chefchaouen,1,1245.88,2026-12-29 19:34:00
+230,C046,Casque audio,Chefchaouen,5,1799.09,2026-12-29 19:28:00
+231,C048,Clavier,Tanger,1,686.15,2026-12-29 16:42:00
+232,C072,Smartphone,Chefchaouen,3,6739.34,2026-12-30 00:13:00
+233,C006,Tablette,Tétouan,3,4446.43,2026-12-29 18:16:00
+234,C029,Smartphone,Tétouan,5,5382.11,2026-12-29 20:36:00
+235,C072,Clavier,Larache,2,769.63,2026-12-30 09:27:00
+236,C026,Smartphone,Martil,3,4522.06,2026-12-30 00:10:00
+237,C046,Ordinateur portable,Larache,3,11333.93,2026-12-29 19:54:00
+238,C037,Tablette,Martil,4,1947.39,2026-12-29 19:33:00
+239,C041,Souris,Tétouan,3,85.31,2026-12-29 19:14:00
+240,C015,Tablette,Chefchaouen,5,3683.5,2026-12-29 16:44:00
+241,C002,Souris,Tanger,1,385.35,2026-12-29 16:16:00
+242,C013,Tablette,Martil,5,2607.92,2026-12-30 03:30:00
+243,C043,Tablette,Martil,3,1930.24,2026-12-29 20:20:00
+244,C073,Smartphone,Tétouan,1,8215.67,2026-12-30 09:43:00
+245,C070,Smartphone,Tétouan,4,3644.03,2026-12-30 09:27:00
+246,C068,Clavier,Tétouan,1,755.07,2026-12-30 06:15:00
+247,C010,Clavier,Martil,4,293.61,2026-12-30 00:04:00
+248,C023,Souris,Chefchaouen,3,453.95,2026-12-30 00:43:00
+249,C017,Clavier,Martil,2,830.85,2026-12-30 06:28:00
+250,C023,Casque audio,Martil,1,1479.12,2026-12-30 08:13:00

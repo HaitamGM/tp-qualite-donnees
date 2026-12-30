@@ -1,0 +1,9 @@
+Export Power BI : 250 lignes -> gold_ventes.csv
+Chiffre d'affaires total : 2,106,822.67 MAD | Panier moyen : 8,427.29 MAD
+
+Chiffre d'affaires par ville :
+  Tanger           47 ventes     486,268.53 MAD
+  Larache          50 ventes     480,873.32 MAD
+  Martil           56 ventes     466,356.53 MAD
+  Tétouan          54 ventes     397,444.96 MAD
+  Chefchaouen      43 ventes     275,879.33 MAD

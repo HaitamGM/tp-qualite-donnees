@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+tp_dbt/target/
+tp_dbt/logs/
+data/warehouse.duckdb

@@ -1,0 +1,4 @@
+data_source warehouse:
+  type: duckdb
+  path: ../data/warehouse.duckdb
+  read_only: true

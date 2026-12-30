@@ -1,0 +1,17 @@
+version: 2
+models:
+  - name: gold_ventes
+    description: Ventes nettoyées et enrichies, prêtes pour Power BI.
+    columns:
+      - name: id_vente
+        data_tests: [unique, not_null]
+      - name: client_id
+        data_tests: [not_null]
+      - name: ville
+        data_tests:
+          - accepted_values:
+              values: ["Tanger", "Tétouan", "Martil", "Chefchaouen", "Larache"]
+      - name: montant_total
+        data_tests: [not_null]
+      - name: date_vente
+        data_tests: [not_null]

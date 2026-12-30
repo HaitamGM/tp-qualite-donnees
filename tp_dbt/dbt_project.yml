@@ -1,0 +1,12 @@
+name: tp_qualite_donnees
+version: "1.0.0"
+config-version: 2
+profile: tp_qualite_donnees
+model-paths: ["models"]
+clean-targets: ["target", "dbt_packages"]
+models:
+  tp_qualite_donnees:
+    staging:
+      +materialized: view
+    gold:
+      +materialized: table
